@@ -11,3 +11,18 @@ Taking Attendance:
 - Enter the date in the dd-mm-yy format. Ex. 01-01-20 is the 1st of January, 2020.
 - If everyone is present, you can hit the "Check All" button instead of manually checking all the names off.
 - Once you are satisfied with your new attendance, hit "Save". If there is a problem with something you have entered, a pop-window will show up and tell you what is wrong. If nothing is wrong, you get a "Saved" message and be brought back to the main menu.
+
+Reviewing Attendance:
+- In the main menu, hit "Review Attendance"
+- Once the window has been brought up, select a date for a meeting's attendance.
+- Hit "Update" to display that meeting's attendance.
+- Now that you have a meeting pulled up, you can hit "Contact missing" to send an automated email to those who were not present to ask them why they were absent or let them know what they missed.
+- Once you are satisfied with your review, hit "Menu" to go back.
+
+Sending Emails:
+- In the menu, hit any of the buttons under "Send email by group" tab, giving you options of what group of people to send emails to.
+- Once a new window pops up, you can select who to send emails to by selecting check boxes or hitting the "Select all" option.
+- Enter a subject in the subject text field, and type out your email in the body text field.
+- Once you are satisfied with your email, hit "Send". A window should pop up saying your email was successful.
+- When you want to exit the email sending window, hit "Cancel" to be brought back to the menu.
+
