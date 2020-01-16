@@ -1,10 +1,12 @@
 Here at GETOUT Inc, we pride ourselves on creating quality products within the confines of ICS4U so we can get really good marks. We also highly value customer trust, and what better way to build trust than to put names and faces to a company name like GETOUT?
 
+
 **Sam Rogers**
 
 Hey, I'm Sam, I'm the guy makes things fun and distracts people from doing really important work very often. I am a full-time student, part-time soldier in the Primary Canadian Reserves. I enjoy hanging out with friends, eating much more food than my 5'6 body really needs and keeping myself in peak physical condition. In school, I am planning on going into computer engineering or computer science, hopefully at RMC in Kingston. I particularly like computer stuff because I like to see how I can take a basic thing and make it do more and more complex things, like using a block of metal to perform insane calculations. 
 
 **Ashwin Boni Bangari**
+
 
 
 **Fred Chen**
