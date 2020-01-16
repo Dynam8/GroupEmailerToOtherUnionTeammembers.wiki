@@ -26,3 +26,12 @@ Sending Emails:
 - Once you are satisfied with your email, hit "Send". A window should pop up saying your email was successful.
 - When you want to exit the email sending window, hit "Cancel" to be brought back to the menu.
 
+Adding/Deleting Users:
+- To add new users, hit the "Add User" button in the home screen. 
+- Enter a user name, that will be used to display who this person is.
+- Enter their email, this will be what emails and notifications are sent to.
+- Give them a permission level, 0 = volunteer, 1 = member, 2 = executive, and 3 = teacher, this determines what kinds of things they can do.
+- To delete users, hit the "Delete User" button on the home screen. 
+- Select the user you want to delete using the checkbox on the right side of the table.
+- Once you have selected all the user(s) you want gone, hit "Confirm Delete".
+- Give them a password and make sure you verify it using the "Confirm Password" box.
